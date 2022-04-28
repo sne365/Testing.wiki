@@ -12,7 +12,7 @@
 * pass by reference deep copy of the list.
 * astric for unpacking iterables
 
-**How to setup Initial test framework for UI:**
+## Setup Initial test framework for UI:
 * pytest framework
     * markers: It will help to run specific test cases with custom marker names- https://docs.pytest.org/en/6.2.x/example/markers.html
     * Order: The order marker help to run the test caseses in order. Order can be set at a class level which helps to control the flow when running the whole test suite.- https://stackoverflow.com/a/67378592
