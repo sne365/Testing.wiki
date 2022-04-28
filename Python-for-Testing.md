@@ -25,7 +25,7 @@
 * **Screenshots:** SeleniumBase automatically handles common WebDriver actions such as spinning up web browsers and saving screenshots during test failures. refer- https://seleniumbase.io/
 * **cross-browser testing:** with the flag `--browser` in the test execution command test cases will run in the desired browser.
 * **mobile testing:** with the flag `--mobile` in the test execution command test cases will run mobile device emulator. Device Metrics can also be customized. refer-https://seleniumbase.io/help_docs/mobile_testing/
-* **parallel testing:** https://www.tutorialspoint.com/pytest/pytest_run_tests_in_parallel.htm
+* **parallel testing:** with cmd `pytest -n <num>` we can achieve parallel running- https://www.tutorialspoint.com/pytest/pytest_run_tests_in_parallel.htm
 
 **How to setup Initial test framework for APIs:**
 in progress...
