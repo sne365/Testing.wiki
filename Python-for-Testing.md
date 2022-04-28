@@ -12,17 +12,20 @@
 * pass by reference deep copy of the list.
 * astric for unpacking iterables
 
-## Setup Initial test framework for UI:
-* pytest framework
-    * markers: It will help to run specific test cases with custom marker names- https://docs.pytest.org/en/6.2.x/example/markers.html
-    * Order: The order marker help to run the test caseses in order. Order can be set at a class level which helps to control the flow when running the whole test suite.- https://stackoverflow.com/a/67378592
-    * rerunflake test: It helps to rerun test cases with a specific number. These are used for test cases that are flaky - https://pypi.org/project/pytest-rerunfailures/
-* Seleniumbase: Better Web Testing with Selenium and pytest. UI Test cases implementation is becomes faster with seleniumbase.- https://seleniumbase.io/
-* logging- https://www.machinelearningplus.com/python/python-logging-guide/
-* writing/reading data into csv- https://realpython.com/pandas-read-write-files/
-* pandas can be used for keyword-driven testing, knowing loc and iloc concepts helps to get data from excel. Code will be well understood and also reduces the lines of code. https://www.analyticsvidhya.com/blog/2020/02/loc-iloc-pandas/
+## [UI Automation framework](https://github.com/sne365/Testing/wiki/Python-for-Testing#setup-initial-test-framework-for-ui)
+* **pytest framework**
+    * **markers:** It will help to run specific test cases with custom marker names- https://docs.pytest.org/en/6.2.x/example/markers.html
+    * **Order:** The order marker help to run the test cases in order. Order can be set at a class level which helps to control the flow when running the whole test suite.- https://stackoverflow.com/a/67378592
+    * **rerunflake test:** It helps to rerun test cases with a specific number. These are used for test cases that are flaky - https://pypi.org/project/pytest-rerunfailures/
+* **Seleniumbase:** Better Web Testing with Selenium and pytest. UI Test cases implementation becomes faster with seleniumbase.- https://seleniumbase.io/
+* **logging**- https://www.machinelearningplus.com/python/python-logging-guide/
+* writing/reading data into csv- This will help to store the test created data which can be accessed in other testcases-https://realpython.com/pandas-read-write-files/
+* **pandas** can be used for keyword-driven testing, knowing loc and iloc concepts helps to get data from excel. Code will be well understood and also reduces the lines of code. https://www.analyticsvidhya.com/blog/2020/02/loc-iloc-pandas/
 * assertion: seleniumbase assertion are well enough
-
+* **Screenshots:** SeleniumBase automatically handles common WebDriver actions such as spinning up web browsers and saving screenshots during test failures. refer- https://seleniumbase.io/
+* **cross-browser testing:** with the flag `--browser` in the test execution command test cases will run in the desired browser.
+* **mobile testing:** with the flag `--mobile` in the test execution command test cases will run mobile device emulator. Device Metrics can also be customized. refer-https://seleniumbase.io/help_docs/mobile_testing/
+* **parallel testing:** https://www.tutorialspoint.com/pytest/pytest_run_tests_in_parallel.htm
 
 **How to setup Initial test framework for APIs:**
 
