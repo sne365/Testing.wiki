@@ -1,2 +1,3 @@
-I write about the automation concepts that I learn day-to-day. 
+**Test automation concepts**
+ 
 Checkout [Python for Testing](https://github.com/sne365/Testing/wiki/Python-for-Testing)
