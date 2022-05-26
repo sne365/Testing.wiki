@@ -28,7 +28,10 @@
 * **parallel testing:** with cmd `pytest -n <num>` we can achieve parallel running- https://www.tutorialspoint.com/pytest/pytest_run_tests_in_parallel.htm
 
 **How to setup Initial test framework for APIs:**
-in progress...
+* **Robot framework**: In simple terms instead of functions we use keywords in robotframework.
+* [**Commands to run scripst**](https://baishanlu.gitbooks.io/robot-framework-cn-en-user-manual/content/6appendices/62all_command_line_options.html): 
+    * Testcases can be grouped under tags and we can run specific tags like for smoke testing.
+ 
 
 
 
