@@ -1,0 +1,47 @@
+# Terms
+* Directory-> Folder
+* Repository-> Where a project is maintained
+Github-> A website where your repository is available online which provides a link for cloning.
+Remote repo-> is the repo in the Github, bitbucket 
+Git-> is CLI for Github
+Git keeps track of changes to text, allowing to go back and forth of version to manage source code.scm,vcm
+# Git Commands
+git clone
+git add
+git commit
+git push
+git pull
+git config --global user.name  "test name"
+git config --global user.email  "test@test.com"
+
+git config user.email   to get the details of email
+
+.gitconfig file has the details of configurations we have set
+
+git help <cmd> will give all the details of usage of cmd
+git help cherry-pick is same as man git-cherry-pick
+
+
+Git config 
+Git config with no options will access the project-level config file.
+
+git init ->to initiate a git repository and it has .git folder in the current folder
+
+git add .-> adds all changes we made from current folder(directory)
+git commit -m "updated file message" -> to commit changes
+practises for commit messages
+
+It should be single line 50 characters
+Multiple line should have 72 characters in single line
+Messgae should be present tense
+ 
+
+git log -> all commit from latest commit at the top
+every commit has unique id
+
+git log -n 5 -> 5 most recent commit
+git log --since=2019-01-01 -> all commit since the given date
+git log --author="test"
+git log --grep="commit msg" -> all commit matching the grep 
+
+
