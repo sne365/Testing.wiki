@@ -44,4 +44,15 @@ git log --since=2019-01-01 -> all commit since the given date
 git log --author="test"
 git log --grep="commit msg" -> all commit matching the grep 
 
+### flow 
+
+ git repo
+  ↑ commit
+staging index
+   ↑ add
+working directory
+
+
+HEAD pointer -> it points to where we last committed in the repository. 
+Inside .git/head folder we can see to which commit the HEAD is pointing.
 
