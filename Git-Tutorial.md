@@ -36,8 +36,8 @@ Multiple line should have 72 characters in single line
 Messgae should be present tense
  
 
-git log -> all commit from latest commit at the top
-every commit has unique id
+git log -> all commits from the latest commit at the top of the working branch
+every commit has unique id 
 
 git log -n 5 -> 5 most recent commit
 git log --since=2019-01-01 -> all commit since the given date
@@ -54,5 +54,18 @@ working directory
 
 
 HEAD pointer -> it points to where we last committed in the repository. 
-Inside .git/head folder we can see to which commit the HEAD is pointing.
+Inside .git/HEAD folder we can see to which commit the HEAD is pointing.
+
+Reason for force push:
+Ignore the differences between the remote version and push my local version.
+
+git log origin/master-> logs the commits details of master
+
+git show ->content changes of the specified commit and details. 
+
+git reset --hard origin/master -> to reset working directory in sync with master due to some forced push by collaborator
+
+git fetch revert
+
+
 
