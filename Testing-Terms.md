@@ -21,7 +21,8 @@ Testing based on customer requirements: validation.
 ## non-functional Testing reference:
  https://medium.com/edureka/functional-testing-vs-non-functional-testing-a08bc732fbdd
 
-## Test Data preparation: To effectively test the application in time, we use the below technique to prepare test data.
+## Test Data preparation: 
+To effectively test the application in time, we use the below technique to prepare test data.
 * Boundary value analysis: Only boundary values are checked like 0,1,5,10,11 for accepted values is in range [1,10]
 * Equivalence Partitioning: Partitioning values like a set and picking a single value from it to test.
 
