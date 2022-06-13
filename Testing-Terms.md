@@ -44,8 +44,8 @@ For example to test for only alphabets accepted for a string field with a size m
 1. [0-10000]Numeric values in the field with size 6-Invalid.... so on
 
 ## Selenium Waits :
-Waits are dynamic it will doesn't wait for a whole given time if it finds the element it will move on to the next line.
-https://selenium-python.readthedocs.io/waits.html#implicit-waits
+Waits are dynamic it will doesn't wait for a whole given time if it finds the element it will move on to the next line.<br />
+https://selenium-python.readthedocs.io/waits.html#implicit-waits.<br />
 Implicit is a global wait, mixing implicit and explicit will result in more wait time. First implicit wait is applied and then the explicit wait
 is applied.
 
