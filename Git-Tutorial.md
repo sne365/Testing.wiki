@@ -46,11 +46,11 @@ git log --grep="commit msg" -> all commit matching the grep
 
 ### flow 
 
- git repo
-  ↑ commit
-staging index
-   ↑ add
-working directory
+ git repo<br />
+       &nbsp;&nbsp;&nbsp;↑ commit <br />
+staging index <br />
+       &nbsp;&nbsp;&nbsp;↑ add <br />
+working directory <br />
 
 
 HEAD pointer -> it points to where we last committed in the repository. 
