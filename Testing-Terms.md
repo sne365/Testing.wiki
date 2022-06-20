@@ -78,10 +78,10 @@ Resulting in more overall execution time or less element finding time resulting 
 
 **Verbs:**
 
-**GET** - To get the requested data with some identifier and filters.
-**POST** - To create a new record in DB, if we provide any identifiers it will create with it else it will generate a identifier. when same data is send for record creation, based on code logic if allowed we can create a duplicate record with a unique identifier.
-**PATCH** - To update a record in DB where only field/fields need to be updated is enough, if the identifier we send in the request is not present in DB error response is thrown.
-**PUT** - It will create a new record if the provided identifier doesnt exist, if the identifier exist it will update the record. We need to send whole body in the request not just the field which need to be updated.
+**GET** - To get the requested data with some identifier and filters.<br />
+**POST** - To create a new record in DB, if we provide any identifiers it will create with it else it will generate a identifier. when same data is send for record creation, based on code logic if allowed we can create a duplicate record with a unique identifier.<br />
+**PATCH** - To update a record in DB where only field/fields need to be updated is enough, if the identifier we send in the request is not present in DB error response is thrown.<br />
+**PUT** - It will create a new record if the provided identifier doesnt exist, if the identifier exist it will update the record. We need to send whole body in the request not just the field which need to be updated.<br />
 **DELETE** - To delete the record for given identifier.
 
 **Detail Link used for reference:** https://learning.postman.com/docs/sending-requests/requests/
