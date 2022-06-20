@@ -18,7 +18,7 @@ Testing each part of the application in-depth. It is scheduled for the weekly an
 ## Acceptance Testing: 
 Testing based on customer requirements: validation.
 
-## non-functional Testing reference:
+## Non-functional Testing reference:
  https://medium.com/edureka/functional-testing-vs-non-functional-testing-a08bc732fbdd
 
 ## Test Data preparation: 
@@ -72,3 +72,29 @@ Resulting in more overall execution time or less element finding time resulting 
 1. `driver.implicitly_wait(10) # seconds`
 1. `driver.get("http://somedomain/url_that_delays_loading")`
 1. `myDynamicElement = driver.find_element_by_id("myDynamicElement")`
+
+
+## API Testing:
+
+**Verbs:**
+
+**GET** - To get the requested data with some identifier and filters.
+**POST** - To create a new record in DB, if we provide any identifiers it will create with it else it will generate a identifier. when same data is send for record creation, based on code logic if allowed we can create a duplicate record with a unique identifier.
+**PATCH** - To update a record in DB where only field/fields need to be updated is enough, if the identifier we send in the request is not present in DB error response is thrown.
+**PUT** - It will create a new record if the provided identifier doesnt exist, if the identifier exist it will update the record. We need to send whole body in the request not just the field which need to be updated.
+**DELETE** - To delete the record for given identifier.
+
+**Detail Link used for reference:** https://learning.postman.com/docs/sending-requests/requests/
+Authentication: Authentication involves confirming the identity of the client sending a request.
+Authorization: Authorization involves confirming that the client has permission to carry out the endpoint operation.
+
+**Referece doc for api url formation:** https://swagger.io/docs/specification/2-0/api-host-and-base-path/
+![image](https://user-images.githubusercontent.com/35843851/174624528-f2cc5290-fbd9-4afa-bcbd-16c6f0b77d24.png)
+
+**Json** is javascript object notation used of **request and response body** in API. Reserved characters and can not be used in JSON and must be properly escaped to be used in strings. https://www.tutorialspoint.com/json_simple/json_simple_escape_characters.html
+
+**Header:** Has information in key value pair like content-type which defines how response to be processed, authenitication, cookies.
+
+
+
+
