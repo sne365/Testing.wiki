@@ -21,6 +21,8 @@ Testing based on customer requirements: validation.
 ## Non-functional Testing reference:
  https://medium.com/edureka/functional-testing-vs-non-functional-testing-a08bc732fbdd
 
+Severity: It defines how much impact a bug has on the application functionality. <br />
+Priority: It defines how fast a bug needs to be fixed. <br />
 ## Test Data preparation: 
 To effectively test the application in time, we use the below technique to prepare test data.
 * Boundary value analysis: Only boundary values are checked like 0,1,5,10,11 for accepted values is in range [1,10]
