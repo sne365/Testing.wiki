@@ -67,5 +67,11 @@ git reset --hard origin/master -> to reset working directory in sync with master
 
 git fetch revert
 
+git commit -m "commit message"
 
+git push origin <branchname>
+
+git status
+
+git checkout <branchname>
 
