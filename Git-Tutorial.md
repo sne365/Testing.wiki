@@ -53,6 +53,8 @@ staging index <br />
 working directory <br />
 
 
+***
+
 HEAD pointer -> it points to where we last committed in the repository. 
 Inside .git/HEAD folder we can see to which commit the HEAD is pointing.
 
